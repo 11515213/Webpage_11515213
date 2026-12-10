@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-labelledby="spaceTitle">
+  <title id="spaceTitle">自在空間插畫佔位圖</title>
+  <rect width="120" height="120" rx="18" fill="#FAF6F0" />
+  <circle cx="60" cy="60" r="44" fill="#E6EFE9" />
+  <rect x="26" y="72" width="68" height="8" rx="4" fill="#5C3D2E" />
+  <rect x="34" y="80" width="6" height="16" rx="2" fill="#3B2419" />
+  <rect x="80" y="80" width="6" height="16" rx="2" fill="#3B2419" />
+  <path d="M46 52 L66 52 L63 72 L49 72 Z" fill="#7C5643" />
+  <path d="M74 72 C74 56, 84 44, 92 38 C86 52, 82 62, 74 72 Z" fill="#2D4C3B" />
+  <circle cx="42" cy="40" r="9" fill="#F2E9DC" stroke="#5C3D2E" stroke-width="3" />
+</svg>

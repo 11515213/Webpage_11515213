@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-labelledby="beansTitle">
+  <title id="beansTitle">精選咖啡豆插畫佔位圖</title>
+  <rect width="120" height="120" rx="18" fill="#FAF6F0" />
+  <circle cx="60" cy="60" r="44" fill="#E6EFE9" />
+  <g transform="translate(44 58) rotate(-25)">
+    <ellipse cx="0" cy="0" rx="18" ry="25" fill="#5C3D2E" />
+    <path d="M0 -20 C6 -6, -6 6, 0 20" fill="none" stroke="#F2E9DC" stroke-width="3" stroke-linecap="round" />
+  </g>
+  <g transform="translate(76 66) rotate(22)">
+    <ellipse cx="0" cy="0" rx="17" ry="23" fill="#3B2419" />
+    <path d="M0 -18 C-5 -5, 5 5, 0 18" fill="none" stroke="#F2E9DC" stroke-width="3" stroke-linecap="round" />
+  </g>
+</svg>
