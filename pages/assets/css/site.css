@@ -6,8 +6,8 @@
   --color-brown-dark: #3b2419;
   --color-brown: #5c3d2e;
   --color-brown-light: #7c5643;
-  --color-green-deep: #523663;
-  --color-green-soft: #e6efe9;
+  --color-purple-deep: #6b21a8;
+  --color-purple-soft: #f3e8ff;
   --color-text: #2f221b;
   --color-text-muted: #68584f;
   --color-white: #ffffff;
@@ -60,7 +60,7 @@ a {
   position: absolute;
   left: -9999px;
   top: 0;
-  background-color: var(--color-green-deep);
+  background-color: var(--color-purple-deep);
   color: var(--color-white);
   padding: 0.6rem 1rem;
   border-radius: var(--radius-sm);
@@ -127,7 +127,7 @@ main {
   font-size: 0.85rem;
   font-weight: 700;
   flex-shrink: 0;
-  border: 2px solid var(--color-green-deep);
+  border: 2px solid var(--color-purple-deep);
 }
 
 .nav-toggle {
@@ -218,7 +218,7 @@ main {
 
 .nav-link.is-active,
 .nav-link[aria-current="page"] {
-  background-color: var(--color-green-deep);
+  background-color: var(--color-purple-deep);
   color: var(--color-white);
   font-weight: 700;
 }
@@ -251,7 +251,7 @@ main {
 }
 
 .btn:focus-visible {
-  outline: 3px solid var(--color-green-deep);
+  outline: 3px solid var(--color-purple-deep);
   outline-offset: 2px;
 }
 
@@ -266,12 +266,12 @@ main {
 
 .btn-secondary {
   background-color: transparent;
-  color: var(--color-green-deep);
-  border-color: var(--color-green-deep);
+  color: var(--color-purple-deep);
+  border-color: var(--color-purple-deep);
 }
 
 .btn-secondary:hover {
-  background-color: var(--color-green-deep);
+  background-color: var(--color-purple-deep);
   color: var(--color-white);
 }
 
@@ -282,8 +282,8 @@ main {
   gap: 0.4rem;
   padding: 0.28rem 0.85rem;
   border-radius: 999px;
-  background-color: var(--color-green-soft);
-  color: var(--color-green-deep);
+  background-color: var(--color-purple-soft);
+  color: var(--color-purple-deep);
   font-size: 0.85rem;
   font-weight: 600;
   letter-spacing: 0.03em;
@@ -427,7 +427,7 @@ main {
   width: 2rem;
   height: 2rem;
   border-radius: 50%;
-  background-color: var(--color-green-deep);
+  background-color: var(--color-purple-deep);
   color: var(--color-white);
   font-size: 0.9rem;
   font-weight: 700;
@@ -448,7 +448,7 @@ main {
 .intro-panel {
   background-color: var(--color-surface);
   border: 1px solid var(--color-border);
-  border-left: 5px solid var(--color-green-deep);
+  border-left: 5px solid var(--color-purple-deep);
   border-radius: var(--radius-md);
   padding: 1.75rem;
   box-shadow: var(--shadow-sm);
@@ -524,8 +524,8 @@ main {
   margin-top: 1rem;
   padding: 1rem 1.15rem;
   border-radius: var(--radius-sm);
-  background-color: var(--color-green-soft);
-  color: var(--color-green-deep);
+  background-color: var(--color-purple-soft);
+  color: var(--color-purple-deep);
   font-size: 0.95rem;
 }
 
@@ -586,7 +586,7 @@ main {
 .footer-link[aria-current="page"] {
   color: var(--color-white);
   font-weight: 700;
-  border-bottom-color: #a8cfb8;
+  border-bottom-color: #d8b4fe;
 }
 
 .footer-bottom {
