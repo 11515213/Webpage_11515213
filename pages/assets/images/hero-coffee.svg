@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" role="img" aria-labelledby="heroTitle">
   <title id="heroTitle">傳說對決10週年咖啡限定主視覺佔位圖</title>
   <rect width="640" height="440" rx="24" fill="#F2E9DC" />
-  <circle cx="515" cy="105" r="78" fill="#E6EFE9" />
+  <circle cx="515" cy="105" r="78" fill="#F3E8FF" />
   <circle cx="120" cy="360" r="90" fill="#E9DEC9" />
 
   <!-- Decorative 10th anniversary emblem -->
   <g transform="translate(465 55)">
-    <rect x="0" y="0" width="115" height="42" rx="21" fill="#2D4C3B" />
+    <rect x="0" y="0" width="115" height="42" rx="21" fill="#6B21A8" />
     <text x="57.5" y="26" text-anchor="middle" font-family="Noto Sans TC, PingFang TC, Microsoft JhengHei, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">10 週年限定</text>
   </g>
 
@@ -19,14 +19,14 @@
     <path d="M104 92 C128 92, 128 130, 102 130" fill="none" stroke="#5C3D2E" stroke-width="5" stroke-linecap="round" />
     <path d="M34 115 L96 115 L92 141 L38 141 Z" fill="#7C5643" opacity="0.85" />
     <polygon points="20,24 110,24 85,72 45,72" fill="#5C3D2E" />
-    <rect x="30" y="68" width="70" height="8" rx="4" fill="#2D4C3B" />
+    <rect x="30" y="68" width="70" height="8" rx="4" fill="#6B21A8" />
   </g>
 
   <!-- Coffee cup & saucer -->
   <g transform="translate(320 205)">
     <!-- Steam -->
     <path d="M52 -10 C42 -28, 66 -38, 54 -56" fill="none" stroke="#7C5643" stroke-width="4" stroke-linecap="round" opacity="0.7" />
-    <path d="M84 -6 C74 -24, 98 -34, 86 -52" fill="none" stroke="#2D4C3B" stroke-width="4" stroke-linecap="round" opacity="0.7" />
+    <path d="M84 -6 C74 -24, 98 -34, 86 -52" fill="none" stroke="#6B21A8" stroke-width="4" stroke-linecap="round" opacity="0.7" />
 
     <ellipse cx="70" cy="112" rx="74" ry="12" fill="#E3D6C5" stroke="#5C3D2E" stroke-width="4" />
     <path d="M18 28 L122 28 C120 82, 102 108, 70 108 C38 108, 20 82, 18 28 Z" fill="#FFFDF9" stroke="#5C3D2E" stroke-width="5" stroke-linejoin="round" />
